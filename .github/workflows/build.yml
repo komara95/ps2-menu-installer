@@ -10,5 +10,5 @@ jobs:
       - run: make
       - uses: actions/upload-artifact@v4
         with:
-          name: MENU-ELF
-          path: MENU.ELF
+          name: PS2-Installer
+          path: PS2-INSTALLER.ELF
